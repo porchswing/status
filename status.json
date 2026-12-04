@@ -15,5 +15,15 @@
       "minimum_required": "1.26.0",
       "is_required": false
     }
+  },
+  "os_requirements": {
+    "ios": {
+      "minimum_version": "16.4",
+      "display_version": "16.4"
+    },
+    "android": {
+      "minimum_api_level": 24,
+      "display_version": "7"
+    }
   }
 }
