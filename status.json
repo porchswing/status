@@ -3,12 +3,12 @@
   "status_options_comment": "healthy, degraded, partial, major",
   "title": "Our swing is a little broken",
   "subtitle": "We're working on it!",
-  "latest_runtime": "1.26",
+  "latest_runtime": "1.27",
   "latest_version": "1.27.1",
   "version_requirements": {
     "runtime": {
       "minimum_required": "1.26",
-      "is_required": false,
+      "is_required": true,
       "block_app": false
     },
     "dot_release": {
