@@ -4,7 +4,7 @@
   "title": "Our swing is a little broken",
   "subtitle": "We're working on it!",
   "latest_runtime": "1.27",
-  "latest_version": "1.27.5",
+  "latest_version": "1.27.6",
   "version_requirements": {
     "runtime": {
       "minimum_required": "1.26",
