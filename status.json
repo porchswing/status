@@ -7,8 +7,8 @@
   "latest_version": "1.27.12",
   "version_requirements": {
     "runtime": {
-      "minimum_required": "1.26",
-      "is_required": true,
+      "minimum_required": "1.27",
+      "is_required": false,
       "block_app": false
     },
     "dot_release": {
