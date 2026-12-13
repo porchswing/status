@@ -8,11 +8,11 @@
   "version_requirements": {
     "runtime": {
       "minimum_required": "1.27",
-      "is_required": false,
-      "block_app": false
+      "is_required": true,
+      "block_app": true
     },
     "dot_release": {
-      "minimum_required": "1.26.0",
+      "minimum_required": "1.27.0",
       "is_required": false
     }
   },
