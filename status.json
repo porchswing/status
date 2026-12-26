@@ -7,12 +7,12 @@
   "latest_version": "1.28.5",
   "version_requirements": {
     "runtime": {
-      "minimum_required": "1.27",
-      "is_required": true,
-      "block_app": true
+      "minimum_required": "1.28",
+      "is_required": false,
+      "block_app": false
     },
     "dot_release": {
-      "minimum_required": "1.27.0",
+      "minimum_required": "1.28.0",
       "is_required": false
     }
   },
